@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Tickets</title>
+  <script src="./script.js"></script>
+</head>
+
+<body onload="init()">
+  <h1>Book Your Movie Ticket</h1>
+  <hr />
+
+  <p>
+    Adult Ticket:
+    <span id="adultCount">0</span>
+    <button id="adultMinus" onclick="decreaseAdult()">-</button>
+    <button id="adultPlus" onclick="increaseAdult()">+</button>
+  </p>
+
+  <p>
+    Child Ticket:
+    <span id="childCount">0</span>
+    <button id="childMinus" onclick="decreaseChild()">-</button>
+    <button id="childPlus" onclick="increaseChild()">+</button>
+  </p>
+
+  <p>
+    Family Package:
+    <span id="familyCount">0</span>
+    <button id="familyMinus" onclick="removeFamilyPackage()">-</button>
+    <button id="familyPlus" onclick="addFamilyPackage()">+</button>
+  </p>
+
+  <p>
+    <strong>Total Ticket Price: €<span id="totalPrice">0.00</span></strong>
+  </p>
+
+</body>
+</html>
